@@ -1,0 +1,6 @@
+{
+  "name": "SafeService Hub",
+  "description": "Почасовая аренда пространств в Казахстане: фотостудии, бьюти-кабинеты, кабинеты для консультаций, медицинские кабинеты и коворкинги.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
